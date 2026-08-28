@@ -1,0 +1,328 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+
+    padding: 20px;
+}
+
+
+
+.app {
+    width: 100%;
+    max-width: 420px;
+}
+
+
+
+
+header {
+    text-align: center;
+    color: white;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 8px;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 15px;
+    color: #d6e4e8;
+}
+
+
+
+.counter-card {
+    background: white;
+
+    border-radius: 25px;
+
+    padding: 35px 25px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+
+    text-align: center;
+}
+
+
+
+
+.label {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    color: #777;
+
+    margin-bottom: 10px;
+}
+
+
+
+
+#count {
+    font-size: 80px;
+
+    color: #203a43;
+
+    margin-bottom: 25px;
+}
+
+
+
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+
+    font-size: 14px;
+
+    color: #555;
+
+    margin-bottom: 8px;
+}
+
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+
+    background: #e5e5e5;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    margin-bottom: 30px;
+}
+
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+
+    background: linear-gradient(90deg, #00b09b, #96c93d);
+
+    border-radius: 20px;
+
+    transition: width 0.3s ease;
+}
+
+
+
+
+.count-button {
+    width: 180px;
+    height: 180px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: linear-gradient(135deg, #00b09b, #96c93d);
+
+    color: white;
+
+    font-size: 30px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow: 0 10px 25px rgba(0, 176, 155, 0.4);
+
+    transition: 0.2s;
+
+    margin-bottom: 25px;
+}
+
+
+.count-button:hover {
+    transform: scale(1.05);
+}
+
+
+.count-button:active {
+    transform: scale(0.95);
+}
+
+
+
+
+.quick-buttons {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    margin-bottom: 25px;
+}
+
+
+.add-btn {
+    flex: 1;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #eef4f4;
+
+    color: #203a43;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.add-btn:hover {
+    background: #203a43;
+
+    color: white;
+
+    transform: translateY(-3px);
+}
+
+
+
+
+.goal-section {
+    margin-top: 10px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 100px;
+
+    gap: 10px;
+
+    text-align: left;
+}
+
+
+.goal-section label {
+    grid-column: 1 / -1;
+
+    font-weight: bold;
+
+    color: #444;
+
+    font-size: 14px;
+}
+
+
+#goalInput {
+    padding: 12px;
+
+    border: 2px solid #ddd;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 16px;
+}
+
+
+#goalInput:focus {
+    border-color: #00b09b;
+}
+
+
+#setGoalButton {
+    border: none;
+
+    border-radius: 10px;
+
+    background: #203a43;
+
+    color: white;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+#setGoalButton:hover {
+    background: #00b09b;
+}
+
+
+
+.reset-button {
+    width: 100%;
+
+    margin-top: 20px;
+
+    padding: 13px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #f1f1f1;
+
+    color: #c0392b;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.reset-button:hover {
+    background: #c0392b;
+
+    color: white;
+}
+
+
+
+
+@media (max-width: 450px) {
+
+    .counter-card {
+        padding: 25px 18px;
+    }
+
+
+    #count {
+        font-size: 65px;
+    }
+
+
+    .count-button {
+        width: 150px;
+        height: 150px;
+
+        font-size: 25px;
+    }
+
+}

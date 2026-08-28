@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tasbih Counter</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        
+        <header>
+            <h1>Tasbih</h1>
+            <p>Keep track of your daily Durood Shareef</p>
+        </header>
+
+
+       
+        <main class="counter-card">
+
+            <p class="label">CURRENT COUNT</p>
+
+            <h2 id="count">0</h2>
+
+
+            <!-- Progress -->
+            <div class="progress-info">
+                <span>Progress</span>
+                <span id="progressText">0%</span>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+
+            <!-- Main Counter Button -->
+            <button id="countButton" class="count-button">
+                TAP
+            </button>
+
+
+            <!-- Quick Add Buttons -->
+            <div class="quick-buttons">
+                <button class="add-btn" data-value="1">+1</button>
+                <button class="add-btn" data-value="5">+5</button>
+                <button class="add-btn" data-value="10">+10</button>
+            </div>
+
+
+            <!-- Goal -->
+            <div class="goal-section">
+                <label for="goalInput">Set Goal</label>
+
+                <input
+                    type="number"
+                    id="goalInput"
+                    value="33"
+                    min="1"
+                >
+
+                <button id="setGoalButton">
+                    Set Goal
+                </button>
+            </div>
+
+
+            <!-- Reset -->
+            <button id="resetButton" class="reset-button">
+                Reset Counter
+            </button>
+
+        </main>
+
+    </div>
+
+
+    <script src="app.js"></script>
+
+</body>
+</html>
